@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="HAZRA IS KUNG FU — মনোযোগ, ভারসাম্য, নমনীয়তা ও আত্মবিশ্বাস বাড়ানোর একটি শেখার জায়গা।">
+  <title>HAZRA IS KUNG FU — Learn • Focus • Grow</title>
+  <style>
+    :root{--bg:#10100f;--panel:#191a18;--gold:#e8b84c;--cream:#f5f0e5;--muted:#c8c2b5;--line:#45453e;--width:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--cream);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}.wrap{width:min(var(--width),92%);margin-inline:auto}
+    .skip-link{position:absolute;top:8px;left:8px;z-index:10;padding:10px 14px;transform:translateY(-160%);border-radius:6px;background:var(--gold);color:#17130a;font-weight:800}.skip-link:focus{transform:translateY(0)}
+    header{position:sticky;top:0;z-index:5;background:#10100f;border-bottom:1px solid var(--line)}@supports(backdrop-filter:blur(12px)){header{background:#10100fee;backdrop-filter:blur(12px)}}
+    nav{position:relative;min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:inline-flex;align-items:center;gap:12px;font-weight:900;letter-spacing:1px}.mark{width:42px;height:42px;display:grid;place-items:center;flex:0 0 auto;border:2px solid var(--gold);border-radius:50%;color:var(--gold);font-size:22px}.brand-accent,.eyebrow,.hero h1 span,.art-caption{color:var(--gold)}
+    .links{display:flex;gap:24px;color:var(--muted);font-size:14px}.links a:hover,.mobile-links a:hover{color:var(--gold)}.mobile-menu{display:none}.mobile-menu summary{cursor:pointer;list-style:none;padding:9px 12px;border:1px solid var(--line);border-radius:7px;color:var(--cream);font-weight:700}.mobile-menu summary::-webkit-details-marker{display:none}.mobile-links{position:absolute;top:calc(100% + 8px);right:0;min-width:210px;display:grid;gap:4px;padding:10px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px #0008}.mobile-links a{padding:9px 10px;border-radius:6px;color:var(--muted)}
+    .btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;border:2px solid transparent;border-radius:7px;background:var(--gold);color:#17130a;font-weight:800;text-align:center}.btn:hover{background:#f1c968}.btn.secondary{border-color:#9a814a;background:transparent;color:var(--cream)}.btn.secondary:hover{background:#292519}
+    .hero{padding:78px 0 70px;background:radial-gradient(ellipse at 78% 38%,#59421c55,transparent 38%),linear-gradient(135deg,#171815,var(--bg) 65%)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.eyebrow{font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}h1{margin:16px 0 20px;font-size:clamp(42px,7vw,76px);line-height:1.12;letter-spacing:-2px}.lead{max-width:590px;color:var(--muted);font-size:18px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .hero-art{position:relative;min-height:350px;display:grid;place-items:center;overflow:hidden;border:1px solid #806b3c;border-radius:18px;background:linear-gradient(145deg,#28251c,#121310)}.hero-art:before,.hero-art:after{position:absolute;width:290px;height:290px;border:1px solid #b88c3c77;border-radius:50%;content:""}.hero-art:after{width:220px;height:220px}.figure{z-index:1;font-size:132px;filter:drop-shadow(0 12px 20px #000)}.art-caption{position:absolute;bottom:20px;z-index:2;font-size:12px;font-weight:800;letter-spacing:4px}
+    section{padding:72px 0}.section-head{max-width:650px;margin:0 auto 34px;text-align:center}.section-head h2{margin:8px 0;font-size:36px;line-height:1.25}.section-head p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{padding:24px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}.ico{font-size:30px}.card h3{margin:12px 0 6px;line-height:1.35}.card p{margin:0;color:var(--muted);font-size:14px}
+    .levels{background:#151612}.level{display:flex;align-items:flex-start;gap:18px}.levels .card{height:100%}.number{width:42px;height:42px;display:grid;flex:0 0 42px;place-items:center;border-radius:50%;background:#3a301c;color:var(--gold);font-weight:900}.note{margin-top:24px;padding:18px 20px;border-left:3px solid var(--gold);border-radius:0 9px 9px 0;background:#211e16;color:var(--cream)}
+    .join{background:linear-gradient(120deg,#342815,#171713);text-align:center}.join h2{margin:0 0 12px;font-size:clamp(30px,5vw,48px);line-height:1.25}.join p{max-width:620px;margin:0 auto 24px;color:var(--muted)}footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+    @media(max-width:760px){.links{display:none}.mobile-menu{display:block;margin-left:auto}.hero{padding-top:55px}.hero-grid{grid-template-columns:1fr;gap:32px}.hero-art{min-height:260px}.cards{grid-template-columns:1fr}.section-head h2{font-size:30px}.nav-cta{padding-inline:14px}}
+    @media(max-width:380px){.brand{gap:8px;font-size:13px}.mark{width:36px;height:36px}.mobile-menu summary{padding-inline:9px}.nav-cta{padding-inline:10px;font-size:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">মূল কনটেন্টে যাও</a>
+  <header><div class="wrap"><nav aria-label="প্রধান নেভিগেশন">
+    <a class="brand" href="#home"><span class="mark" aria-hidden="true">武</span><span>HAZRA <span class="brand-accent">KUNG FU</span></span></a>
+    <div class="links"><a href="#about">আমাদের লক্ষ্য</a><a href="#skills">স্কিল</a><a href="#levels">শেখার ধাপ</a><a href="#safety">নিরাপত্তা</a></div>
+    <details class="mobile-menu"><summary>মেনু</summary><div class="mobile-links"><a href="#about">আমাদের লক্ষ্য</a><a href="#skills">স্কিল</a><a href="#levels">শেখার ধাপ</a><a href="#safety">নিরাপত্তা</a></div></details>
+    <a class="btn nav-cta" href="#start">শুরু করো</a>
+  </nav></div></header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="home-title"><div class="wrap hero-grid"><div>
+      <div class="eyebrow">DISCIPLINE • RESPECT • CONFIDENCE</div><h1 id="home-title">শিখো Kung Fu.<br><span>নিজেকে গড়ো।</span></h1>
+      <p class="lead">HAZRA IS KUNG FU — মনোযোগ, ভারসাম্য, নমনীয়তা ও আত্মবিশ্বাস বাড়ানোর একটি শেখার জায়গা। ধীরে ধীরে শেখো, নিরাপদে অনুশীলন করো।</p>
+      <div class="actions"><a class="btn" href="#skills">স্কিল দেখো</a><a class="btn secondary" href="#about">আরও জানো</a></div>
+    </div><div class="hero-art" aria-hidden="true"><div class="figure">🥋</div><div class="art-caption">FOCUS YOUR POWER</div></div></div></section>
+    <section id="about" aria-labelledby="about-title"><div class="wrap"><div class="section-head"><div class="eyebrow">OUR MISSION</div><h2 id="about-title">শুধু শক্তি নয়, শৃঙ্খলাও</h2><p>Kung Fu শেখার পথে ধৈর্য, সম্মান এবং নিয়মিত অনুশীলন সবচেয়ে গুরুত্বপূর্ণ।</p></div>
+      <div class="cards"><article class="card"><div class="ico" aria-hidden="true">🧠</div><h3>মনোযোগ</h3><p>মন শান্ত রাখা, নির্দেশ শোনা এবং ধাপে ধাপে শেখার অভ্যাস।</p></article><article class="card"><div class="ico" aria-hidden="true">⚖️</div><h3>ভারসাম্য</h3><p>সহজ ব্যালান্স ও শরীরের নিয়ন্ত্রণের অনুশীলন।</p></article><article class="card"><div class="ico" aria-hidden="true">🌱</div><h3>আত্মবিশ্বাস</h3><p>নিজের উন্নতি বুঝতে শেখা এবং অন্যদের সম্মান করা।</p></article></div>
+    </div></section>
+    <section id="skills" class="levels" aria-labelledby="skills-title"><div class="wrap"><div class="section-head"><div class="eyebrow">LEARNING SKILLS</div><h2 id="skills-title">যে স্কিলগুলো শিখবে</h2><p>শুরুতে ফিটনেস ও মৌলিক শরীরচর্চার দিকে মন দাও।</p></div>
+      <div class="cards"><article class="card"><div class="ico" aria-hidden="true">🧘</div><h3>Warm-up &amp; Stretching</h3><p>হালকা ওয়ার্ম-আপ, নমনীয়তা এবং শরীর প্রস্তুত করার অনুশীলন।</p></article><article class="card"><div class="ico" aria-hidden="true">🦶</div><h3>Balance Practice</h3><p>সহজ, স্থির ভঙ্গিতে ভারসাম্য ও পায়ের স্থিতি অনুশীলন।</p></article><article class="card"><div class="ico" aria-hidden="true">💨</div><h3>Breathing &amp; Focus</h3><p>স্বাভাবিক শ্বাস-প্রশ্বাস, মনোযোগ এবং শান্ত থাকার অনুশীলন।</p></article><article class="card"><div class="ico" aria-hidden="true">🤸</div><h3>Mobility</h3><p>নিরাপদ সীমার মধ্যে কাঁধ, কোমর ও পায়ের হালকা নড়াচড়া।</p></article><article class="card"><div class="ico" aria-hidden="true">🏃</div><h3>Fitness</h3><p>বয়স-উপযোগী হালকা ফিটনেস ও বিশ্রামের অভ্যাস।</p></article><article class="card"><div class="ico" aria-hidden="true">🤝</div><h3>Respect &amp; Discipline</h3><p>সঙ্গীকে সম্মান করা, নিয়ম মানা এবং দায়িত্বশীল থাকা।</p></article></div>
+    </div></section>
+    <section id="levels" aria-labelledby="levels-title"><div class="wrap"><div class="section-head"><div class="eyebrow">YOUR JOURNEY</div><h2 id="levels-title">তোমার শেখার ধাপ</h2><p>নিজের গতিতে এগিয়ে যাও—তাড়াহুড়ো নয়।</p></div>
+      <div class="cards"><article class="card level"><div class="number" aria-hidden="true">১</div><div><h3>Beginner</h3><p>ওয়ার্ম-আপ, ভঙ্গি, ভারসাম্য ও নিরাপত্তার নিয়ম শেখা।</p></div></article><article class="card level"><div class="number" aria-hidden="true">২</div><div><h3>Intermediate</h3><p>প্রশিক্ষকের তত্ত্বাবধানে সমন্বয়, নমনীয়তা ও ফিটনেস উন্নত করা।</p></div></article><article class="card level"><div class="number" aria-hidden="true">৩</div><div><h3>Advanced</h3><p>যোগ্য প্রশিক্ষকের সঙ্গে উন্নত অনুশীলন ও দক্ষতার মূল্যায়ন।</p></div></article></div>
+    </div></section>
+    <section id="safety" class="levels" aria-labelledby="safety-title"><div class="wrap"><div class="section-head"><div class="eyebrow">TRAIN SMART</div><h2 id="safety-title">নিরাপত্তা সবার আগে</h2><p>এই ওয়েবসাইটটি শেখার ধারণা ও সাধারণ ফিটনেসের জন্য।</p></div>
+      <div class="note"><span aria-hidden="true">⚠️</span> কোনো কৌশল কাউকে আঘাত করার জন্য ব্যবহার করবে না। কঠিন মুভ, লাফ, স্প্যারিং বা আত্মরক্ষার অনুশীলন একা করবে না—অভিভাবক ও যোগ্য প্রশিক্ষকের তত্ত্বাবধান নাও। ব্যথা বা অস্বস্তি হলে থেমে যাও।</div>
+    </div></section>
+    <section class="join" id="start" aria-labelledby="start-title"><div class="wrap"><div class="eyebrow">START YOUR JOURNEY</div><h2 id="start-title">আজ থেকেই শেখার অভ্যাস গড়ো</h2><p>প্রথমে সহজ ব্যায়াম, ধৈর্য এবং নিয়মিত অনুশীলন। প্রতিদিন নিজের ছোট্ট উন্নতিটুকু উদযাপন করো।</p><a class="btn" href="#home">উপরে ফিরে যাও ↑</a></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© 2026 HAZRA IS KUNG FU</span><span>Learn • Focus • Grow</span><span>প্রস্তাবিত ঠিকানা: hazra.is.kungfu.com</span></div></footer>
+</body>
+</html>
